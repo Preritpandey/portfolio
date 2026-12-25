@@ -1,0 +1,9 @@
+node_modules
+package-lock.json
+.env
+.DS_Store
+.idea
+.vscode
+.env.local
+.env.development.local
+.qodo
